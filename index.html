@@ -26,12 +26,13 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--sky);outline-offset:3
 .bar nav a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:600}.bar nav a:hover{color:var(--navy)}
 .bar nav .btn{color:#fff;padding:10px 20px;font-size:14.5px}
 .hero{position:relative;overflow:hidden;margin-top:-92px;padding:170px 0 96px;color:#fff;background:radial-gradient(900px 520px at 88% 0%,rgba(215,30,252,.4),transparent 60%),radial-gradient(900px 520px at 0% 100%,rgba(4,156,253,.35),transparent 60%),var(--night)}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:center}
 .pxs span{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);background:var(--c);opacity:.5;animation:fl 7s ease-in-out var(--d) infinite}
 @keyframes fl{50%{transform:translateY(-18px)}}
-.eyebrow{display:block;font:800 clamp(24px,3.6vw,40px)/1.15 "Unbounded","Manrope",sans-serif;letter-spacing:-.01em;margin-bottom:22px;background:linear-gradient(90deg,#8FD3FF,#D71EFC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:block;white-space:nowrap;font:800 clamp(16px,3.3vw,38px)/1.12 "Unbounded","Manrope",sans-serif;letter-spacing:-.02em;margin-bottom:22px;background:linear-gradient(90deg,#8FD3FF,#D71EFC);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:860px){.eyebrow{font-size:clamp(15px,4.8vw,40px)}}
 .eyebrow small{display:block;font:700 14px "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-top:8px;-webkit-text-fill-color:#CBD7FA;color:#CBD7FA}
-h1{font-size:clamp(32px,5.2vw,62px);font-weight:800}
+h1{font-size:clamp(22px,3vw,34px);font-weight:800}
 h1 em{font-style:normal;background:linear-gradient(90deg,#049CFD,#D71EFC);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.l{font-size:clamp(17px,2vw,20px);color:#CBD7FA;max-width:54ch;margin:22px 0 32px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
